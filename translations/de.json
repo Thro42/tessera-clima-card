@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "name": "Deutsch"
+  },
+  "screen": {
+    "decimal": ",",
+    "now": "Ist {n}",
+    "heating": "Heizen",
+    "cooling": "Kühlen",
+    "idle": "Bereit",
+    "off": "Aus",
+    "unavailable": "Nicht verf.",
+    "mode": "Modus",
+    "m_off": "Aus",
+    "m_heat": "Heizen",
+    "m_cool": "Kühlen",
+    "m_auto": "Auto",
+    "m_heat_cool": "Heiz/Kühl",
+    "m_dry": "Entfeuchten",
+    "m_fan_only": "Lüften",
+    "contact_open": "Offen",
+    "contact_closed": "Zu",
+    "contact_unknown": "Unbekannt"
+  },
+  "app": {
+    "name": "Tessera Clima-Card",
+    "summary": "Klima- und Heizungs-Dial mit Modussteuerung und optionalem Tür-/Fensterkontakt.",
+    "tile_name": "Clima-Card",
+    "card_name": "Clima-Card",
+    "tile_example": "Wohnzimmer 21,0°",
+    "opt_layout": "Karten-Layout",
+    "opt_layout_hint": "Klima zeigt direkte Modustasten; Heizung einen Knopf zum Durchschalten.",
+    "opt_layout_climate": "Klima (Modusreihe)",
+    "opt_layout_heating": "Heizung (Modusknopf)",
+    "opt_contact": "Tür-/Fensterkontakt",
+    "opt_contact_hint": "Optionaler binary_sensor für offen, geschlossen oder unbekannt auf Kachel und Karte."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "name": "Nederlands"
+  },
+  "screen": {
+    "decimal": ",",
+    "now": "Nu {n}",
+    "heating": "Verwarmen",
+    "cooling": "Koelen",
+    "idle": "Stand-by",
+    "off": "Uit",
+    "unavailable": "Niet besch.",
+    "mode": "Modus",
+    "m_off": "Uit",
+    "m_heat": "Verwarmen",
+    "m_cool": "Koelen",
+    "m_auto": "Auto",
+    "m_heat_cool": "Warm/Koel",
+    "m_dry": "Ontvocht.",
+    "m_fan_only": "Ventileren",
+    "contact_open": "Open",
+    "contact_closed": "Dicht",
+    "contact_unknown": "Onbekend"
+  },
+  "app": {
+    "name": "Tessera Clima-Card",
+    "summary": "Klimaat- en verwarmingsknop met HVAC-modusbediening en optioneel raam-/deurcontact.",
+    "tile_name": "Clima-Card",
+    "card_name": "Clima-Card",
+    "tile_example": "Woonkamer 21,0°",
+    "opt_layout": "Kaartindeling",
+    "opt_layout_hint": "Klimaat toont directe modusknoppen; Verwarming toont één wisselknop.",
+    "opt_layout_climate": "Klimaat (modusrij)",
+    "opt_layout_heating": "Verwarming (modusknop)",
+    "opt_contact": "Raam-/deursensor",
+    "opt_contact_hint": "Optionele binary_sensor getoond als open, dicht of onbekend op tegel en kaart."
+  }
+}

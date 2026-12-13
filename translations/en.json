@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "name": "English"
+  },
+  "screen": {
+    "decimal": ".",
+    "now": "Now {n}",
+    "heating": "Heating",
+    "cooling": "Cooling",
+    "idle": "Idle",
+    "off": "Off",
+    "unavailable": "Unavailable",
+    "mode": "Mode",
+    "m_off": "Off",
+    "m_heat": "Heat",
+    "m_cool": "Cool",
+    "m_auto": "Auto",
+    "m_heat_cool": "Heat/Cool",
+    "m_dry": "Dry",
+    "m_fan_only": "Fan",
+    "contact_open": "Open",
+    "contact_closed": "Closed",
+    "contact_unknown": "Unknown"
+  },
+  "app": {
+    "name": "Tessera Clima-Card",
+    "summary": "Climate and heating dial with HVAC mode controls and optional window/door contact status.",
+    "tile_name": "Clima-Card",
+    "card_name": "Clima-Card",
+    "tile_example": "Living room 21.0°",
+    "opt_layout": "Card layout",
+    "opt_layout_hint": "Climate shows direct mode buttons; Heating shows one button that cycles modes.",
+    "opt_layout_climate": "Climate (mode row)",
+    "opt_layout_heating": "Heating (mode button)",
+    "opt_contact": "Window/door sensor",
+    "opt_contact_hint": "Optional binary_sensor shown as open, closed, or unknown on tile and card."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "name": "Português"
+  },
+  "screen": {
+    "decimal": ",",
+    "now": "Atual {n}",
+    "heating": "Aquecer",
+    "cooling": "Arrefecer",
+    "idle": "Inativo",
+    "off": "Desligado",
+    "unavailable": "Indisponível",
+    "mode": "Modo",
+    "m_off": "Desligado",
+    "m_heat": "Aquecer",
+    "m_cool": "Arrefecer",
+    "m_auto": "Auto",
+    "m_heat_cool": "Aquec./Frio",
+    "m_dry": "Secar",
+    "m_fan_only": "Ventilar",
+    "contact_open": "Aberto",
+    "contact_closed": "Fechado",
+    "contact_unknown": "Desconhecido"
+  },
+  "app": {
+    "name": "Tessera Clima-Card",
+    "summary": "Mostrador de climatização e aquecimento com modos HVAC e contacto opcional de porta/janela.",
+    "tile_name": "Clima-Card",
+    "card_name": "Clima-Card",
+    "tile_example": "Sala 21,0°",
+    "opt_layout": "Aspeto do cartão",
+    "opt_layout_hint": "Clima mostra botões diretos de modo; Aquecimento mostra um botão cíclico.",
+    "opt_layout_climate": "Clima (barra de modos)",
+    "opt_layout_heating": "Aquecimento (botão de modo)",
+    "opt_contact": "Sensor de porta/janela",
+    "opt_contact_hint": "binary_sensor opcional mostrado como aberto, fechado ou desconhecido na peça e no cartão."
+  }
+}

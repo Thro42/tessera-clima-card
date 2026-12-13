@@ -1,0 +1,53 @@
+# Tessera Clima-Card: a climate tile with - and + keys, optional door/window contact status, and a detail dial card
+# with selectable Climate (direct mode bar) or Heating (single cycling mode key) layout.
+# Every field is explained in docs/MANIFEST.md of tessera-plugins.
+id: clima_card
+version: 0.1.0
+api: "0.15"
+icon: thermometer
+maintainer: Thro42
+license: MIT
+stage: beta
+topics: [home]
+attributes: [ai-developed]
+requires:
+  esphome: 2026.6.2
+boards: any
+flash_kb: 12
+
+permissions:
+  # climate.set_temperature for the dial and -/+ keys; climate.set_hvac_mode for supported HVAC mode controls.
+  home_assistant_actions: [climate.set_temperature, climate.set_hvac_mode]
+
+cards:
+  - { id: dial, name: card_name }
+
+tiles:
+  - id: dial
+    name: tile_name
+    icon: thermometer
+    # From 1x1: the editor starts a tile at one cell and grows it one axis at a time.
+    sizes: { min: 1x1, max: 4x4 }
+    memory: 3400
+    domains: [climate]
+    attributes: [temperature, current_temperature, min_temp, max_temp, target_temp_step, hvac_action, hvac_modes, supported_features]
+    example: tile_example
+    options:
+      # Detail card appearance: Climate shows a row of directly selectable supported HVAC mode buttons;
+      # Heating shows a single mode button that cycles through supported HVAC modes.
+      - id: layout
+        kind: choice
+        default: climate
+        choices:
+          - { value: climate, label: opt_layout_climate }
+          - { value: heating, label: opt_layout_heating }
+        label: opt_layout
+        hint: opt_layout_hint
+      # Optional door/window contact sensor (binary_sensor: on = open, off = closed, unknown/unavailable = unknown).
+      - id: contact
+        kind: entity
+        domains: [binary_sensor]
+        attributes: [device_class]
+        label: opt_contact
+        hint: opt_contact_hint
+    preview: { title: "{name}", value: "{temperature}" }

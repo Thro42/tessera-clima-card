@@ -1,0 +1,96 @@
+# What tools/preview.py shows (docs/PREVIEW.md): Climate and Heating layouts, window/door contact states
+# (open, closed, unknown, unconfigured), and climate states (cooling, heating, idle, off, unavailable).
+# The first example appears first in store.png.
+tiles:
+  - tile: dial
+    name: Living
+    entity: climate.living_ac
+    sizes: [2x2, 3x2, 4x4, 1x1, 2x1]
+    options:
+      layout: climate
+      contact: binary_sensor.living_window
+  - tile: dial
+    name: Kids Room
+    entity: climate.kids_heating
+    sizes: [2x2]
+    options:
+      layout: heating
+      contact: binary_sensor.kids_door
+  - tile: dial
+    name: Guest AC
+    entity: climate.guest_ac
+    sizes: [2x2]
+    options:
+      layout: climate
+      contact: binary_sensor.guest_window
+  - tile: dial
+    name: Bath
+    entity: climate.bath_heating
+    sizes: [2x2]
+    options:
+      layout: heating
+  - tile: dial
+    name: Garage
+    entity: climate.garage
+    sizes: [2x2]
+
+states:
+  climate.living_ac:
+    state: cool
+    attributes:
+      temperature: 22.0
+      current_temperature: 24.3
+      min_temp: 16
+      max_temp: 30
+      target_temp_step: 0.5
+      supported_features: 1
+      hvac_action: cooling
+      hvac_modes: ["off", fan_only, heat, cool, heat_cool, dry, auto]
+  binary_sensor.living_window:
+    state: "on"
+    attributes:
+      device_class: window
+  climate.kids_heating:
+    state: heat
+    attributes:
+      temperature: 20.5
+      current_temperature: 19.1
+      min_temp: 7
+      max_temp: 35
+      target_temp_step: 0.5
+      supported_features: 1
+      hvac_action: heating
+      hvac_modes: ["off", heat, auto]
+  binary_sensor.kids_door:
+    state: "off"
+    attributes:
+      device_class: door
+  climate.guest_ac:
+    state: "off"
+    attributes:
+      temperature: 20.0
+      current_temperature: 18.0
+      min_temp: 16
+      max_temp: 30
+      target_temp_step: 0.5
+      supported_features: 1
+      hvac_action: "off"
+      hvac_modes: ["off", fan_only, heat, cool, auto, dry]
+  binary_sensor.guest_window:
+    state: unknown
+    attributes:
+      device_class: window
+  climate.bath_heating:
+    state: heat
+    attributes:
+      temperature: 22.0
+      current_temperature: 22.0
+      min_temp: 7
+      max_temp: 35
+      target_temp_step: 0.5
+      supported_features: 1
+      hvac_action: idle
+      hvac_modes: [heat]
+  climate.garage:
+    state: unavailable
+    attributes: {}
